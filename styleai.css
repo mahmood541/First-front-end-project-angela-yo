@@ -1,0 +1,247 @@
+ body {
+     background-color: #f6f5f5;
+     background: #EEAECA;
+     background: radial-gradient(circle, rgba(238, 174, 202, 0.25) 0%, rgba(148, 187, 233, 0.25) 100%);
+ }
+
+ .css-selector {
+     background: linear-gradient(268deg, #f8eefb, #ffffff);
+     background-size: 400% 400%;
+
+     -webkit-animation: AnimationName 6s ease infinite;
+     -moz-animation: AnimationName 6s ease infinite;
+     -o-animation: AnimationName 6s ease infinite;
+     animation: AnimationName 6s ease infinite;
+ }
+
+ @-webkit-keyframes AnimationName {
+     0% {
+         background-position: 0% 49%
+     }
+
+     50% {
+         background-position: 100% 52%
+     }
+
+     100% {
+         background-position: 0% 49%
+     }
+ }
+
+ @-moz-keyframes AnimationName {
+     0% {
+         background-position: 0% 49%
+     }
+
+     50% {
+         background-position: 100% 52%
+     }
+
+     100% {
+         background-position: 0% 49%
+     }
+ }
+
+ @-o-keyframes AnimationName {
+     0% {
+         background-position: 0% 49%
+     }
+
+     50% {
+         background-position: 100% 52%
+     }
+
+     100% {
+         background-position: 0% 49%
+     }
+ }
+
+ @keyframes AnimationName {
+     0% {
+         background-position: 0% 49%
+     }
+
+     50% {
+         background-position: 100% 52%
+     }
+
+     100% {
+         background-position: 0% 49%
+     }
+ }
+
+ .jacquard-24-regular {
+     font-family: "Jacquard 24", system-ui;
+     font-weight: 400;
+     font-style: normal;
+ }
+
+ .roboto-mono {
+     font-family: "Roboto Mono", monospace;
+     font-optical-sizing: auto;
+     font-weight: 300;
+     font-style: normal;
+ }
+
+ /* Hero Section Styling */
+ .Me-writing-div {
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+     gap: 40px;
+     border-radius: 40px;
+     border: 1px solid rgba(0, 0, 0, 0.1);
+     background: rgba(204, 194, 220, 0.16);
+     max-width: 900px;
+     /* زغّرنا الحجم الثابت الكبير ليكون responsive */
+     margin: 0 auto;
+     padding: 30px;
+     position: relative;
+ }
+
+ .HMephoto {
+     position: relative;
+ }
+
+ .Me-writing-pngImage {
+     width: 250px;
+     /* تصغير الصورة لتناسب الكونتينر */
+     height: 330px;
+     object-fit: cover;
+     border-radius: 30px;
+     border: 2px solid rgba(0, 0, 0, 0.1);
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+ }
+
+ .HPixelHi {
+     position: absolute;
+     top: -10px;
+     right: 80px;
+     width: 70px;
+     /* background: white; */
+     padding: 5px;
+     border-radius: 10px;
+     /* box-shadow: 0 2px 5px rgba(0,0,0,0.1); */
+ }
+
+ .HPixelHi img {
+     width: 100%;
+     height: auto;
+ }
+
+ .info-section {
+     display: flex;
+     flex-direction: column;
+ }
+
+ .HMyname {
+     font-size: 3rem;
+     /* تصغير الخط ليتناسق */
+     line-height: 1.1;
+     margin-bottom: 0;
+ }
+
+ .HJob {
+     font-size: 2.2rem;
+     margin-bottom: 25px;
+ }
+
+ .contact-info {
+     display: flex;
+     align-items: center;
+     font-size: 1.1rem;
+     margin-bottom: 15px;
+ }
+
+ .contact-info svg {
+     margin-right: 15px;
+ }
+
+ /* About Me & Skills Section */
+ .JacHeader {
+     font-size: 3.5rem;
+     text-align: center;
+     margin-bottom: 15px;
+ }
+
+ .about-text {
+     font-size: 1.1rem;
+     line-height: 1.6;
+ }
+
+ img.AboutMeSelfie {
+     width: 280px;
+     height: 280px;
+     border-radius: 50%;
+     object-fit: cover;
+     border: 4px ridge #50505092;
+     display: block;
+     margin: 0 auto;
+ }
+
+ /* Skills Badges */
+ .skill-badge {
+     background-color: #ffb3c6;
+     /* لون زهري قريب للصورة */
+     color: #000;
+     border: 1px solid #000;
+     border-radius: 20px;
+     padding: 8px 18px;
+     font-family: "Roboto Mono", monospace;
+     font-size: 1rem;
+     display: flex;
+     box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+ }
+
+ .JacHeader {
+     font-family: "Jacquard 24", system-ui;
+     font-size: 5rem;
+     text-align: center;
+
+ }
+
+
+ .ProjectDiv {
+
+     width: 75%;
+
+
+ }
+
+ .ProjectDiv span {
+
+     font-weight: 400;
+
+
+ }
+
+
+
+
+ .ProjectDiv img {
+
+     width: 100%;
+     opacity: 90%;
+     /* height: 10%;
+ */
+     border-radius: 1%;
+     /* border: 3px ridge #50505092; */
+     object-fit: cover;
+
+ }
+
+ .ContactButton {
+     color: rgb(85, 84, 84);
+     background: #EEB2AE;
+     background: radial-gradient(circle, rgba(238, 178, 174, 1) 0%, rgba(238, 174, 202, 0.6) 100%);
+ }
+
+
+
+ hr {
+     border: 0;
+     height: 1px;
+     background: #333;
+     background-image: linear-gradient(to right, #ccc, #333, #ccc);
+ }

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us - 541 $ Co</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        background-color: #f6f5f5;
+        background: radial-gradient(circle, rgba(238, 174, 202, 0.25) 0%, rgba(148, 187, 233, 0.25) 100%);
+        min-height: 100vh;
+      }
+
+      .css-selector {
+        background: linear-gradient(268deg, #f8eefb, #ffffff);
+        background-size: 400% 400%;
+        animation: AnimationName 6s ease infinite;
+      }
+
+      @keyframes AnimationName {
+        0% { background-position: 0% 49% }
+        50% { background-position: 100% 52% }
+        100% { background-position: 0% 49% }
+      }
+
+      .jacquard-24-regular {
+        font-family: "Jacquard 24", system-ui;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .roboto-mono {
+        font-family: "Roboto Mono", monospace;
+        font-weight: 300;
+        font-style: normal;
+      }
+
+      .JacHeader {
+        font-family: "Jacquard 24", system-ui;
+        font-size: 5rem;
+        text-align: center;
+        margin-bottom: 15px;
+      }
+
+      /* Contact Form Container (matching your theme's card style) */
+      .Contact-Form-div {
+        border-radius: 40px;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        background: rgba(204, 194, 220, 0.16);
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 40px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      /* Custom Form Inputs */
+      .form-control {
+        border-radius: 15px;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        background-color: rgba(255, 255, 255, 0.7);
+        padding: 12px 15px;
+      }
+
+      .form-control:focus {
+        background-color: rgba(255, 255, 255, 0.9);
+        border-color: #EEB2AE;
+        box-shadow: 0 0 0 0.25rem rgba(238, 178, 174, 0.25);
+      }
+
+      .form-label {
+        font-weight: 500;
+        color: #333;
+        margin-left: 5px;
+      }
+
+      /* Contact Button */
+      .ContactButton {
+        color: #000;
+        background: radial-gradient(circle, rgba(238, 178, 174, 1) 0%, rgba(238, 174, 202, 0.8) 100%);
+        border: 1px solid #000;
+        border-radius: 20px;
+        padding: 12px 24px;
+        font-size: 1.1rem;
+        font-weight: 500;
+        box-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+        transition: all 0.2s ease;
+      }
+
+      .ContactButton:hover {
+        transform: translateY(-2px);
+        box-shadow: 3px 4px 5px rgba(0,0,0,0.15);
+        color: #000;
+      }
+
+      hr {
+        border: 0;
+        height: 1px;
+        background: #333;
+        background-image: linear-gradient(to right, #ccc, #333, #ccc);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+   <nav class="navbar navbar-expand-lg bg-body-tertiary mb-5 shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand jacquard-24-regular" href="index.html"> 541 $ Co</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="ContactMe.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+    <!-- Contact Section -->
+    <div class="container mb-5">
+      <h1 class="JacHeader">Say Hello !</h1>
+      
+      <div class="Contact-Form-div mt-4">
+        <form id="contactForm">
+          <div class="mb-4">
+            <label for="nameInput" class="form-label roboto-mono">Name</label>
+            <input type="text" class="form-control roboto-mono" id="nameInput" placeholder="John Doe" required>
+          </div>
+          
+          <div class="mb-4">
+            <label for="emailInput" class="form-label roboto-mono">Email Address</label>
+            <input type="email" class="form-control roboto-mono" id="emailInput" placeholder="name@example.com" required>
+          </div>
+          
+          <div class="mb-4">
+            <label for="messageTextarea" class="form-label roboto-mono">Message</label>
+            <textarea class="form-control roboto-mono" id="messageTextarea" rows="5" placeholder="What's on your mind?..." required></textarea>
+          </div>
+          
+          <div class="text-center mt-5">
+            <button type="submit" class="btn ContactButton roboto-mono w-100">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+      // Simple logic to handle form submit without refreshing
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        // Here you can connect it to your database or API
+        alert('Your message has been sent successfully! (This is a demo alert)');
+        this.reset();
+      });
+    </script>
+  </body>
+</html>
